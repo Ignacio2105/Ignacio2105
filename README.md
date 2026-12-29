@@ -1,8 +1,8 @@
-&#x20;\<h1 align="center">Hi there 👋, I'm Ignacio Calderón\</h1>
+&#x20;<h1 align="center">Hi there 👋, I'm Ignacio Calderón</h1>
 
-\<h3 align="center">Cybersecurity | Blue Team | Red Team | Pentesting | Ethical Hacking\</h3>
+<h3 align="center">Cybersecurity | Blue Team | Red Team | Pentesting | Ethical Hacking</h3>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/ignacio-calderon-programador/](https://www.linkedin.com/in/ignacio-calderon-programador/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Ignacio2105](https://github.com/Ignacio2105)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">  <a href="[https://www.linkedin.com/in/ignacio-calderon-programador/](https://www.linkedin.com/in/ignacio-calderon-programador/)" target="\_blank"><img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> </a><a href="[https://github.com/Ignacio2105](https://github.com/Ignacio2105)" target="\_blank"> <img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a></p>
 
 ---
 
@@ -18,7 +18,7 @@ My professional goal is to contribute to protecting organizational technology as
 
 ### 🎯 Areas of Interest
 
-\<p>   \<img src="[https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge\&logo=shield\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge\&logo=target\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pentesting-333333?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Pentesting-333333?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)" /> \</p>
+<p><img src="[https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge\&logo=shield\&logoColor=white)"/><img src="[https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge\&logo=target\&logoColor=white)"/><img src="[https://img.shields.io/badge/Pentesting-333333?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Pentesting-333333?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/><img src="[https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)"/></p>
 
 - 🔵 Security Operations Center (SOC) & Security Analysis.
 - 🔴 Penetration Testing & Vulnerability Assessment.
