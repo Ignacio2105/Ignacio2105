@@ -44,7 +44,9 @@ My professional goal is to contribute to protecting organizational technology as
 
 **Networking & Security**
 
-\<p>   \<img src="[https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge\&logo=cisco\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=linux\&logoColor=white)" /> \</p>
+<p>
+  <img src="[https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge\&logo=cisco\&logoColor=white)"/><img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=linux\&logoColor=white)"/>
+</p>
 
 ### 📜 Certifications
 
@@ -76,8 +78,8 @@ I believe practical experience is essential in cybersecurity. I use hands-on lab
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Continuous learning, practical challenges and a commitment to cybersecurity."\</i>
-\</p>
+<p align="center">
+&#x20;<i>"Continuous learning, practical challenges and a commitment to cybersecurity."</i>
+</p>
 
-\<h3 align="center">Let's connect and grow in Cybersecurity! 🔐\</h3>
+<h3 align="center">Let's connect and grow in Cybersecurity! 🔐</h3>
