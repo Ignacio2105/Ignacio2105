@@ -1,7 +1,15 @@
 &#x20;<h1 align="center">Hi there 👋, I'm Ignacio Calderón</h1>
 
 <h3 align="center">Cybersecurity | Blue Team | Red Team | Pentesting | Ethical Hacking</h3>
-<p align="center">  <a href="[https://www.linkedin.com/in/ignacio-calderon-programador/](https://www.linkedin.com/in/ignacio-calderon-programador/)" target="\_blank"><img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> </a><a href="[https://github.com/Ignacio2105](https://github.com/Ignacio2105)" target="\_blank"> <img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a></p>
+ <p align="center">
+  <a href="https://www.linkedin.com/in/ignacio-calderon-programador/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Ignacio2105" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
