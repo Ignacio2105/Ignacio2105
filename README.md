@@ -18,7 +18,12 @@ My professional goal is to contribute to protecting organizational technology as
 
 ### 🎯 Areas of Interest
 
-<p><img src="[https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge\&logo=shield\&logoColor=white)"/><img src="[https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge\&logo=target\&logoColor=white)"/><img src="[https://img.shields.io/badge/Pentesting-333333?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Pentesting-333333?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/><img src="[https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)"/></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Blue%20Team-0077B6?style=for-the-badge&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Red%20Team-DC2626?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pentesting-333333?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ethical%20Hacking-222222?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+</p>
 
 - 🔵 Security Operations Center (SOC) & Security Analysis.
 - 🔴 Penetration Testing & Vulnerability Assessment.
