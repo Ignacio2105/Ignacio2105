@@ -36,17 +36,26 @@ My professional goal is to contribute to protecting organizational technology as
 
 **Operating Systems**
 
-<p><img src="[https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/><img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/><img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" />
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
 **Pentesting & Reconnaissance**
 
-<p><img src="[https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Nmap-214478?style=for-the-badge\&logo=linux\&logoColor=white)"/><img src="[https://img.shields.io/badge/Gobuster-333333?style=for-the-badge&logo=gnu-bash&logoColor=white](https://img.shields.io/badge/Gobuster-333333?style=for-the-badge\&logo=gnu-bash\&logoColor=white)"/> <img src="[https://img.shields.io/badge/Feroxbuster-444444?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Feroxbuster-444444?style=for-the-badge\&logo=linux\&logoColor=white)"/><img src="[https://img.shields.io/badge/WhatWeb-222222?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WhatWeb-222222?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/></p>
+ <p align="center">
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Gobuster-333333?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Gobuster" />
+  <img src="https://img.shields.io/badge/Feroxbuster-444444?style=for-the-badge&logo=linux&logoColor=white" alt="Feroxbuster" />
+  <img src="https://img.shields.io/badge/WhatWeb-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WhatWeb" />
+</p>
 
 **Networking & Security**
 
-<p>
-  <img src="[https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge\&logo=cisco\&logoColor=white)"/><img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=linux\&logoColor=white)"/>
+ <p align="center">
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=linux&logoColor=white" alt="TCP/IP" />
 </p>
 
 ### 📜 Certifications
